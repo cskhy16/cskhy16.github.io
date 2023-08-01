@@ -1,9 +1,9 @@
 ---
 layout: post
-start_end: "Mar, 2018 - Present"
+start_end: "Oct, 2020 - Present"
 inline: true
 ---
 
 [Pohang University of Science and Technology (POSTECH)](https://postech.ac.kr/eng/), Pohang, South Korea \
-Integrated M.S./Ph.D. student in Computer Science and Engineering \
-Advisor: Prof. [Minsu Cho](https://cvlab.postech.ac.kr/~mcho)
+Integrated M.S./Ph.D. in Graduate School of Artificial Intelligence \
+Advisor: Prof. [Jungseul Ok](https://sites.google.com/view/jungseulok)
