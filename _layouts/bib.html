@@ -2,12 +2,12 @@
 ---
 <!-- _layouts/bib.html -->
       <div class="row">
-        <div class="col-sm-3">
+        <!-- <div class="col-sm-3">
           {% if entry.img_path -%}
               {% include figure.html path=entry.img_path class="img-fluid rounded z-depth-1" zoomable=false %}
           {%- endif %}
-        </div>
-        <!-- <div class="col-sm-2 abbr">
+        </div> -->
+        <div class="col-sm-2 abbr">
         {%- if entry.abbr -%}
           {%- if site.data.venues[entry.abbr] -%}
           <abbr class="badge"><a href="{{site.data.venues[entry.abbr].url}}">{{entry.abbr}}</a></abbr>
@@ -15,7 +15,7 @@
           <abbr class="badge">{{entry.abbr}}</abbr>
           {%- endif -%}
         {%- endif -%}
-        </div> -->
+        </div>
 
         <!-- Entry bib key -->
         <div id="{{entry.key}}" class="col-sm-8">
