@@ -3,13 +3,14 @@ layout: post
 inline: true
 ---
 
-**Teaching assistant in the external courses**
-- [Hyundai Steel](https://www.hyundai-steel.com/en/index.hds) AI training course project advisory (May 2021)
-- [SK Hynix](https://www.skhynix.com/) ML Champion course (August 2020)
-- [Samsung Electronics](https://www.samsung.com/sec/) Artificial intelligence capabilities training course (August 2018)
-- [POSCO](https://www.posco.co.kr/) AI expert training course (June-July 2018)
+**Intern & Education**
+- Nomad Connection (2017 Summer)
+- Samsung Electronics (2018 Summer)
+- Seoul National University Exchange Student (2019 Winter)
+- SK Hynix (2020 Winter)
+- I-Corps (2020 Fall)
 
-**Teaching assistant in the courses in POSTECH**
-- CSED441 Computer Vision (2018) 
-- CSED232 Object-oriented programming (2018 Spring)
-    
+**Teaching Assistant**
+- CSED515 Machine Learning (2021 Fall, 2022 Fall)
+- CSED273 Digital System Design (2023 Spring)
+- Hyundai Steel (January 2022)

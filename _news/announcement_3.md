@@ -1,7 +1,7 @@
 ---
 layout: post
-date: 2023-02-07
+date: 2022-07-28
 inline: true
 ---
 
-Joined [NVIDIA](https://www.nvidia.com) as an Intern.
+I won the best paper award at [CKAIA 2022](https://aiassociation.kr/).

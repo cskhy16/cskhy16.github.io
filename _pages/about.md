@@ -13,13 +13,19 @@ profile:
 news: true  # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
-honors: true
+honors: false
 experience: false
 education: true
 teaching: true
 ---
 
-I am a graduate student in the Graduate School of Artificial Intelligence at POSTECH. I am a member of the Computer Vision Lab at POSTECH, advised by Prof. Suha Kwak. Previously, I completed my B.S. in Mechanical Engineering at POSTECH.
+# **Hoyoung** Kim
+<br>
+I am a graduate student in the [Graduate School of Artificial Intelligence](https://ai.postech.ac.kr/) at [POSTECH](https://postech.ac.kr/eng/) and a member of the [Machine Learning Laboratory](https://ml.postech.ac.kr/#home), advised by Prof. [Jungseul Ok](https://sites.google.com/view/jungseulok). 
+
+My research interest lies in exploring a wide range of direct and indirect feedbacks, spanning from human annotations to self-improvements, all aimed at the evolution of artificial intelligence.
+
+If you are interested in my research projects, please feel free to contact me via cskhy16@postech.ac.kr.
 
 <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder. -->
 

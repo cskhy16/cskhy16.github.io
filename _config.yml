@@ -228,8 +228,8 @@ jekyll-archives:
 
 scholar:
 
-  last_name: Seo
-  first_name: [Ahyun]
+  last_name: Kim
+  first_name: [Hoyoung]
 
   style: apa
   locale: en
@@ -257,7 +257,7 @@ scholar:
 # -----------------------------------------------------------------------------
 
 imagemagick:
-  enabled: false
+  enabled: true
   widths:
     - 480
     - 800
@@ -270,7 +270,7 @@ imagemagick:
     - ".png"
     - ".tiff"
   output_formats:
-    webp: "-quality 75%"
+    webp: "-resize 800x"
 
 # -----------------------------------------------------------------------------
 # Jekyll Diagrams
