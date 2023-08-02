@@ -13,7 +13,7 @@ layout: default
 
         <article>
           {% if page.profile -%}
-          <div class="profile float-{%- if page.profile.align == 'left' -%}left{%- else -%}right{%- endif -%}">
+          <div class="profile float-{%- if page.profile.align == 'left' -%}left{%- else -%}right{%- endif -%}" style="width:220px; margin-top:40px; margin-right:50px">
             {%- if page.profile.image %}
               {%- assign profile_image_path = page.profile.image | prepend: 'assets/img/' -%}
               
@@ -60,15 +60,15 @@ layout: default
           <!-- TA -->
           {%- include education.html %}
           {%- endif %}
+          
+          {% if page.selected_papers -%}
+            <!-- Selected papers -->
+            {%- include selected_papers.html %}
+          {%- endif %}
 
           {% if page.teaching -%}
           <!-- TA -->
           {%- include teaching.html %}
-          {%- endif %}
-
-          {% if page.selected_papers -%}
-            <!-- Selected papers -->
-            {%- include selected_papers.html %}
           {%- endif %}
 
           {%- if page.social %}

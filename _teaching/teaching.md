@@ -13,4 +13,4 @@ inline: true
 **Teaching Assistant**
 - CSED515 Machine Learning (2021 Fall, 2022 Fall)
 - CSED273 Digital System Design (2023 Spring)
-- Hyundai Steel (January 2022)
+- Hyundai Steel (Jan, 2022)
