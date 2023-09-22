@@ -14,3 +14,4 @@ inline: true
 - CSED515 Machine Learning (2021 Fall, 2022 Fall)
 - CSED273 Digital System Design (2023 Spring)
 - Hyundai Steel (Jan, 2022)
+- POSCO (Aug, 2023)
