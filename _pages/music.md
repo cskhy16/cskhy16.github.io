@@ -8,8 +8,10 @@ nav: true
 
 I have a keen interest in music, particularly enjoying playing classical piano and engaging in rapping and singing. 
 
-1. Chopin - Etude in C major Op. 10 No. 1
+* Chopin - Etude in C major Op. 10 No. 1
+
 {% include music.html id="C8OWFz_xqxA" %}  
 
-2. Debussy - Arabesque No. 1
+* Debussy - Arabesque No. 1
+
 {% include music.html id="-rDOW06sjN0" %}
