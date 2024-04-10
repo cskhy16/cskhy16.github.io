@@ -23,7 +23,7 @@ group :jekyll_plugins do
     gem 'webrick'
     gem 'jekyll-github-metadata'
     gem 'jekyll-target-blank'
-    gem 'htmlcompressor'
+    gem 'htmlcompressor' 
     gem 'htmlbeautifier'
 end
 group :other_plugins do
