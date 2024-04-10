@@ -24,7 +24,7 @@ group :jekyll_plugins do
     gem 'jekyll-github-metadata'
     gem 'jekyll-target-blank'
     gem 'htmlcompressor'
-    gem 'htmlbeautifier'
+    gem 'htmlbeautifier' 
 end
 group :other_plugins do
     gem 'feedjira'
