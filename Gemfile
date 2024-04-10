@@ -26,6 +26,7 @@ group :jekyll_plugins do
     gem 'htmlcompressor' 
     gem 'htmlbeautifier'
     gem 'faraday-retry'
+    gem 'uri', '0.13.0'
 end
 group :other_plugins do
     gem 'feedjira'
