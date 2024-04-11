@@ -1,17 +1,25 @@
 ---
 layout: page
 permalink: /music/
-title: Music
+title: 🎹
+title2: Music 🎹 🎧🎤
 description: 
 nav: true
 ---
 
-I have a keen interest in music, particularly enjoying playing classical piano and engaging in rapping and singing. 
+I have a strong passion for music, especially classical piano playing, as well as rapping and singing.
+Recently, I have been focused on playing Chopin's compositions and attending [academy](https://map.naver.com/p/entry/place/1999753961?c=15.00,0,0,0,dh) for practice.
 
-* Chopin - Etude in C major Op. 10 No. 1
+<br>
 
-{% include music.html id="C8OWFz_xqxA" %}  
-
-* Debussy - Arabesque No. 1
-
-{% include music.html id="-rDOW06sjN0" %}
+<div style="text-align: center;">
+    <div style="display: inline-block; margin-right: 10px;">
+        <h6><strong>Chopin - Etude in C major Op. 10 No. 1</strong></h6>
+        {% include music.html id="C8OWFz_xqxA" %}
+    </div>>
+    <br><br>
+    <div style="display: inline-block;">
+        <h6><strong>Debussy - Arabesque No. 1</strong></h6>
+        {% include music.html id="-rDOW06sjN0" %}
+    </div>
+</div>
