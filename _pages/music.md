@@ -21,7 +21,7 @@ Recently, I have been focused on playing Chopin's compositions and attending [ac
     <div style="display: inline-block; margin-right: 10px;">
         <h6><strong>Chopin - Etude in C major Op. 10 No. 1</strong></h6>
         {% include music.html id="C8OWFz_xqxA" %}
-    </div>>
+    </div>
     <br><br>
     <div style="display: inline-block;">
         <h6><strong>Debussy - Arabesque No. 1</strong></h6>
