@@ -21,7 +21,7 @@ We sincerely appreciate the [band academy](https://map.naver.com/p/entry/place/1
     </div>
     <br><br>
     <div style="display: inline-block;">
-        <h6><strong>1. Kyuhyun - Flying, Deep in the Night (Covered by Check Shirts)</strong></h6>
+        <h6><strong>2. Kyuhyun - Flying, Deep in the Night (Covered by Check Shirts)</strong></h6>
         {% include music.html id="UgRHygZeHKM" %}
     </div>
     <br><br>
