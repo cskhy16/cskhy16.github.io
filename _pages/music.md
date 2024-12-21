@@ -13,19 +13,19 @@ Furthermore, I served as the keyboard session player for a band called Check Shi
 <br>
 
 <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
-    <div style="flex: 1 1 45%; max-width: 45%; text-align: center;">
+    <div style="flex: 1 1 45%; max-width: 45%; text-align: center; margin: 10px;">
         <h6><strong>Chopin - Nocturne No. 20 in C Sharp Minor Op. Posth</strong></h6>
         {% include music.html id="_to0-qMolCg" %}
     </div>
-    <div style="flex: 1 1 45%; max-width: 45%; text-align: center;">
+    <div style="flex: 1 1 45%; max-width: 45%; text-align: center; margin: 10px;">
         <h6><strong>Chopin - Nocturne Op. 9 No. 2</strong></h6>
         {% include music.html id="AgPy94ZjZpo" %}
     </div>
-    <div style="flex: 1 1 45%; max-width: 45%; text-align: center;">
+    <div style="flex: 1 1 45%; max-width: 45%; text-align: center; margin: 10px;">
         <h6><strong>Chopin - Etude in C major Op. 10 No. 1</strong></h6>
         {% include music.html id="C8OWFz_xqxA" %}
     </div>
-    <div style="flex: 1 1 45%; max-width: 45%; text-align: center;">
+    <div style="flex: 1 1 45%; max-width: 45%; text-align: center; margin: 10px;">
         <h6><strong>Debussy - Arabesque No. 1</strong></h6>
         {% include music.html id="-rDOW06sjN0" %}
     </div>
