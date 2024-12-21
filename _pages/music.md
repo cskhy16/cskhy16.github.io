@@ -8,23 +8,28 @@ nav: true
 ---
 
 I have a strong passion for music, especially classical piano playing, as well as rapping and singing.
-Recently, I have been focused on playing Chopin's compositions and attending [academy](https://map.naver.com/p/entry/place/1999753961?c=15.00,0,0,0,dh) for practice.
+Recently, I have been focused on playing Chopin's compositions and attending the [academy](https://map.naver.com/p/entry/place/1999753961?c=15.00,0,0,0,dh) for practice.
 Furthermore, I served as the keyboard session player for a band called Check Shirts.
+We sincerely appreciate the [academy](https://map.naver.com/p/entry/place/15690794?c=19.24,0,0,0,dh) for providing us with a space to practice and perform.
+
 <br>
 
 <div style="text-align: center;">
     <div style="display: inline-block;">
-        <h6><strong>1. 너드커넥션 - 그대만 있다면 (Covered by Check Shirts)</strong></h6>
+        <h6><strong>1. Nerd Connection - If I Have You Only (Covered by Check Shirts)</strong></h6>
         {% include music.html id="JSC378o0TMM" %}
     </div>
+    <br><br>
     <div style="display: inline-block;">
-        <h6><strong>1. 너드커넥션 - 그대만 있다면 (Covered by Check Shirts)</strong></h6>
-        {% include music.html id="JSC378o0TMM" %}
+        <h6><strong>1. Kyuhyun - Flying, Deep in the Night (Covered by Check Shirts)</strong></h6>
+        {% include music.html id="UgRHygZeHKM" %}
     </div>
+    <br><br>
     <div style="display: inline-block;">
-        <h6><strong>1. 너드커넥션 - 그대만 있다면 (Covered by Check Shirts)</strong></h6>
-        {% include music.html id="JSC378o0TMM" %}
+        <h6><strong>3. Nerd Connection - Back in Time (Covered by Check Shirts)</strong></h6>
+        {% include music.html id="kLXU73_YnQY" %}
     </div>
+    <br><br>
     <div style="display: inline-block;">
         <h6><strong>4. Chopin - Nocturne No. 20 in C Sharp Minor Op. Posth</strong></h6>
         {% include music.html id="_to0-qMolCg" %}
