@@ -4,9 +4,10 @@ inline: true
 ---
 
 **Reviewer**
+- Conference on Computer Vision and Pattern Recognition (CVPR)
+- International Conference on Learning Representations (ICLR)
+- International Conference on Computer Vision (ICCV)
 - International Journal of Computer Vision (IJCV)
-- International Conference on Learning Representations (ICLR): 2025
-- Conference on Computer Vision and Pattern Recognition (CVPR): 2025
 
 **Intern & Education**
 - Nomad Connection (2017 Summer)
