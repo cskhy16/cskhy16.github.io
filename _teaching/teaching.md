@@ -5,6 +5,7 @@ inline: true
 
 **Reviewer**
 - Conference on Computer Vision and Pattern Recognition (CVPR)
+- Neural Information Processing Systems (NeurIPS)
 - International Conference on Learning Representations (ICLR)
 - International Conference on Computer Vision (ICCV)
 - International Journal of Computer Vision (IJCV)
