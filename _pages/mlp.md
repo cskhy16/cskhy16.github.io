@@ -53,8 +53,7 @@ Authors may submit a **one-page rebuttal** addressing reviewer comments.
 ---
 
 ## Decision & Acceptance
-* In-person program-committee meeting: **30 June 2025**.  
-* **≈ 50 %** acceptance rate.  
+* In-person program-committee meeting: **30 June 2025**. 
 * Accepted work will be presented as a **12-minute oral** or a **poster** during the workshop.
 
 ---
