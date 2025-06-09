@@ -2,13 +2,14 @@
 layout: page    
 permalink: /mlp/
 title: MLP
-title2: MLP
+title2:
 description: 
 nav: true
 ---
 
-# Machine Learning at POSTECH (MLP) Workshop — 2025  
+# Machine Learning at POSTECH (MLP) Workshop 
 POSTECH Graduate School of AI · Pohang, Republic of Korea  
+[MLP Workshop OpenReview Page](https://openreview.net/group?id=postech.ac.kr/POSTECH/2025/MLP_Workshop)
 
 ---
 
@@ -26,7 +27,7 @@ Novelty is welcome but not strictly required; proposals may expand on ongoing re
 
 ## Submission Format
 * **Length:** Maximum **3 pages** (figures/tables included, references excluded).  
-* **Template:** Any standard two-column ML conference template, 10-pt font, PDF.  
+* **Template:** Any standard one-column ML conference template, 10-pt font, PDF. (ICLR 2025)
 * **Anonymity:** **No** anonymization.  
 * **Deadline:** **19 June 2025, 23:59 KST**. Late submissions will not be reviewed.
 
@@ -54,7 +55,6 @@ Authors may submit a **one-page rebuttal** addressing reviewer comments.
 
 ## Decision & Acceptance
 * In-person program-committee meeting: **30 June 2025**. 
-* Accepted work will be presented as a **12-minute oral** or a **poster** during the workshop.
 
 ---
 
@@ -66,11 +66,13 @@ Authors may submit a **one-page rebuttal** addressing reviewer comments.
 | Reviews returned | **23 Jun 2025** |
 | Rebuttal deadline | **27 Jun 2025** |
 | Final decision | **30 Jun 2025** |
-| Workshop day | **TBA (July 2025)** |
+| Workshop day | **19-20 Aug 2025** | (Gyeongju)
 
 ---
 
 ## How to Submit
-Upload your PDF to the MLP submission portal (URL forthcoming).  
+Upload your PDF to the following MLP submission portal:
+
+[MLP Workshop OpenReview Page](https://openreview.net/group?id=postech.ac.kr/POSTECH/2025/MLP_Workshop)
 
 Join us at POSTECH to discuss bold ideas and shape the next wave of machine-learning research!
