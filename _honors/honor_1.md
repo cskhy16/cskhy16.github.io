@@ -4,6 +4,7 @@ inline: true
 ---
 
 **CVPR 2025 Outstanding Reviewer**
+<br>
 
 **BK21 Excellence Paper Award, POSTECH GSAI (2024)**
 - *Active Label Correction for Semantic Segmentation with Foundation Models* (ICML24)
