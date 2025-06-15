@@ -21,16 +21,18 @@ We sincerely appreciate the [band academy](https://map.naver.com/p/entry/place/1
     margin-top: 2rem;
   }
   .music-grid > div {
-    /* 두 개씩, 각 아이템은 전체 컨테이너의 45% 너비 */
     flex: 0 0 45%;
     max-width: 45%;
   }
+
+  /* ★ 여기서 height 덮어쓰기 + 비율 고정 ★ */
   .music-grid iframe {
-    width: 100%;
-    height: auto;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16/9;
   }
 
-  /* 모바일 뷰에서는 한 줄에 1개 */
+  /* 모바일에서는 한 줄에 하나 */
   @media (max-width: 800px) {
     .music-grid > div {
       flex: 0 0 100%;
