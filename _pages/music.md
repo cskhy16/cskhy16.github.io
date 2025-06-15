@@ -15,8 +15,8 @@ We sincerely appreciate the [band academy](https://map.naver.com/p/entry/place/1
 <style>
   .music-grid {
     display: grid;
-    /* 한 줄에 2개씩 고정 */
-    grid-template-columns: repeat(2, 1fr);
+    /* 한 줄에 2개, 최소 400px씩 확보 */
+    grid-template-columns: repeat(2, minmax(400px, 1fr));
     gap: 1rem;
     justify-items: center;
     margin-top: 2rem;
