@@ -16,37 +16,42 @@ We sincerely appreciate the [band academy](https://map.naver.com/p/entry/place/1
 
 <div style="text-align: center;">
     <div style="display: inline-block;">
-        <h6><strong>1. Nerd Connection - If I Have You Only (Covered by Check Shirts)</strong></h6>
+        <h6><strong>1. Chopin - Etude Op. 25 No. 1 in A flat Major</strong></h6>
+        {% include music.html id="R0YcFDC4TKY" %}
+    </div>
+    <br><br>
+    <div style="display: inline-block;">
+        <h6><strong>2. Nerd Connection - If I Have You Only (Covered by Check Shirts)</strong></h6>
         {% include music.html id="JSC378o0TMM" %}
     </div>
     <br><br>
     <div style="display: inline-block;">
-        <h6><strong>2. Kyuhyun - Flying, Deep in the Night (Covered by Check Shirts)</strong></h6>
+        <h6><strong>3. Kyuhyun - Flying, Deep in the Night (Covered by Check Shirts)</strong></h6>
         {% include music.html id="UgRHygZeHKM" %}
     </div>
     <br><br>
     <div style="display: inline-block;">
-        <h6><strong>3. Nerd Connection - Back in Time (Covered by Check Shirts)</strong></h6>
+        <h6><strong>4. Nerd Connection - Back in Time (Covered by Check Shirts)</strong></h6>
         {% include music.html id="kLXU73_YnQY" %}
     </div>
     <br><br>
     <div style="display: inline-block;">
-        <h6><strong>4. Chopin - Nocturne No. 20 in C Sharp Minor Op. Posth</strong></h6>
+        <h6><strong>5. Chopin - Nocturne No. 20 in C Sharp Minor Op. Posth</strong></h6>
         {% include music.html id="_to0-qMolCg" %}
     </div>
     <br><br>
     <div style="display: inline-block;">
-        <h6><strong>5. Chopin - Nocturne Op. 9 No. 2</strong></h6>
+        <h6><strong>6. Chopin - Nocturne Op. 9 No. 2</strong></h6>
         {% include music.html id="AgPy94ZjZpo" %}
     </div>
     <br><br>
     <div style="display: inline-block; margin-right: 10px;">
-        <h6><strong>6. Chopin - Etude in C major Op. 10 No. 1</strong></h6>
+        <h6><strong>7. Chopin - Etude in C major Op. 10 No. 1</strong></h6>
         {% include music.html id="C8OWFz_xqxA" %}
     </div>
     <br><br>
     <div style="display: inline-block;">
-        <h6><strong>7. Debussy - Arabesque No. 1</strong></h6>
+        <h6><strong>8. Debussy - Arabesque No. 1</strong></h6>
         {% include music.html id="-rDOW06sjN0" %}
     </div>
 </div>
