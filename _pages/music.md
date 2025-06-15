@@ -12,51 +12,44 @@ Recently, I have been focused on playing Chopin's compositions and attending the
 Furthermore, I served as the keyboard session player for a band called Check Shirts.
 We sincerely appreciate the [band academy](https://map.naver.com/p/entry/place/15690794?c=19.24,0,0,0,dh) for providing us with a space to practice and perform.
 
-<br>
-
 <style>
   .music-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    /* 한 줄에 2개씩 고정 */
+    grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
     justify-items: center;
+    margin-top: 2rem;
   }
-  .music-grid h6 {
-    margin-bottom: .5rem;
+  .music-grid iframe {
+    width: 100%;
+    height: auto;
   }
 </style>
 
 <div class="music-grid">
-  <div>
-    <h6><strong>1. Chopin - Etude Op. 25 No. 1 in A♭ Major</strong></h6>
+  <div aria-label="Chopin – Etude Op. 25 No. 1 in A♭ Major">
     {% include music.html id="R0YcFDC4TKY" %}
   </div>
-  <div>
-    <h6><strong>2. Nerd Connection - If I Have You Only (Covered by Check Shirts)</strong></h6>
+  <div aria-label="Nerd Connection – If I Have You Only (Covered by Check Shirts)">
     {% include music.html id="JSC378o0TMM" %}
   </div>
-  <div>
-    <h6><strong>3. Kyuhyun - Flying, Deep in the Night (Covered by Check Shirts)</strong></h6>
+  <div aria-label="Kyuhyun – Flying, Deep in the Night (Covered by Check Shirts)">
     {% include music.html id="UgRHygZeHKM" %}
   </div>
-  <div>
-    <h6><strong>4. Nerd Connection - Back in Time (Covered by Check Shirts)</strong></h6>
+  <div aria-label="Nerd Connection – Back in Time (Covered by Check Shirts)">
     {% include music.html id="kLXU73_YnQY" %}
   </div>
-  <div>
-    <h6><strong>5. Chopin - Nocturne No. 20 in C♯ Minor, Op. Posth.</strong></h6>
+  <div aria-label="Chopin – Nocturne No. 20 in C♯ Minor, Op. Posth.">
     {% include music.html id="_to0-qMolCg" %}
   </div>
-  <div>
-    <h6><strong>6. Chopin - Nocturne Op. 9 No. 2</strong></h6>
+  <div aria-label="Chopin – Nocturne Op. 9 No. 2">
     {% include music.html id="AgPy94ZjZpo" %}
   </div>
-  <div>
-    <h6><strong>7. Chopin - Etude in C Major, Op. 10 No. 1</strong></h6>
+  <div aria-label="Chopin – Etude in C Major, Op. 10 No. 1">
     {% include music.html id="C8OWFz_xqxA" %}
   </div>
-  <div>
-    <h6><strong>8. Debussy - Arabesque No. 1</strong></h6>
+  <div aria-label="Debussy – Arabesque No. 1">
     {% include music.html id="-rDOW06sjN0" %}
   </div>
 </div>
