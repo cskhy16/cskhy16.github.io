@@ -14,6 +14,54 @@ We sincerely appreciate the [band academy](https://map.naver.com/p/entry/place/1
 
 <br>
 
+<style>
+  .music-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+    justify-items: center;
+  }
+  .music-grid h6 {
+    margin-bottom: .5rem;
+  }
+</style>
+
+<div class="music-grid">
+  <div>
+    <h6><strong>1. Chopin - Etude Op. 25 No. 1 in A♭ Major</strong></h6>
+    {% include music.html id="R0YcFDC4TKY" %}
+  </div>
+  <div>
+    <h6><strong>2. Nerd Connection - If I Have You Only (Covered by Check Shirts)</strong></h6>
+    {% include music.html id="JSC378o0TMM" %}
+  </div>
+  <div>
+    <h6><strong>3. Kyuhyun - Flying, Deep in the Night (Covered by Check Shirts)</strong></h6>
+    {% include music.html id="UgRHygZeHKM" %}
+  </div>
+  <div>
+    <h6><strong>4. Nerd Connection - Back in Time (Covered by Check Shirts)</strong></h6>
+    {% include music.html id="kLXU73_YnQY" %}
+  </div>
+  <div>
+    <h6><strong>5. Chopin - Nocturne No. 20 in C♯ Minor, Op. Posth.</strong></h6>
+    {% include music.html id="_to0-qMolCg" %}
+  </div>
+  <div>
+    <h6><strong>6. Chopin - Nocturne Op. 9 No. 2</strong></h6>
+    {% include music.html id="AgPy94ZjZpo" %}
+  </div>
+  <div>
+    <h6><strong>7. Chopin - Etude in C Major, Op. 10 No. 1</strong></h6>
+    {% include music.html id="C8OWFz_xqxA" %}
+  </div>
+  <div>
+    <h6><strong>8. Debussy - Arabesque No. 1</strong></h6>
+    {% include music.html id="-rDOW06sjN0" %}
+  </div>
+</div>
+
+<!--
 <div style="text-align: center;">
     <div style="display: inline-block;">
         <h6><strong>1. Chopin - Etude Op. 25 No. 1 in A flat Major</strong></h6>
@@ -55,3 +103,4 @@ We sincerely appreciate the [band academy](https://map.naver.com/p/entry/place/1
         {% include music.html id="-rDOW06sjN0" %}
     </div>
 </div>
+-->
