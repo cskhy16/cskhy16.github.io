@@ -45,6 +45,9 @@ We sincerely appreciate the [band academy](https://map.naver.com/p/entry/place/1
   <div aria-label="Chopin – Etude Op. 25 No. 1 in A♭ Major">
     {% include music.html id="R0YcFDC4TKY" %}
   </div>
+  <div aria-label="Yuhki Kuramoto - Lake Louise">
+    {% include music.html id="8CuNbOL9Xe8" %}
+  </div>
   <div aria-label="Nerd Connection – If I Have You Only (Covered by Check Shirts)">
     {% include music.html id="JSC378o0TMM" %}
   </div>
