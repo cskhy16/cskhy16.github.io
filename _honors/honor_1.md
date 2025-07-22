@@ -3,7 +3,7 @@ layout: post
 inline: true
 ---
 
-**CVPR 2025 Outstanding Reviewer**
+**CVPR Outstanding Reviewer (2025)**
 <br>
 
 **BK21 Excellence Paper Award, POSTECH GSAI (2024)**
