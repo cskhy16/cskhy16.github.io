@@ -4,10 +4,11 @@ inline: true
 ---
 
 **Reviewer**
-- Conference on Computer Vision and Pattern Recognition (2025)
-- Neural Information Processing Systems (2025)
-- International Conference on Learning Representations (2025)
-- International Conference on Computer Vision (2025)
+- Conference on Computer Vision and Pattern Recognition (CVPR): 2025
+- Neural Information Processing Systems (NeurIPS): 2025
+- International Conference on Learning Representations (ICLR): 2025
+- International Conference on Computer Vision (ICCV): 2025
+- Winter Conference on Applications of Computer Vision (WACV): 2026
 - International Journal of Computer Vision (IJCV)
 
 **Intern & Education**
