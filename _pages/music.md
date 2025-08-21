@@ -45,6 +45,9 @@ We sincerely appreciate the [band academy](https://map.naver.com/p/entry/place/1
   <div aria-label="Chopin – Etude Op. 25 No. 1 in A♭ Major">
     {% include music.html id="R0YcFDC4TKY" %}
   </div>
+  <div aria-label="Chopin – Nocturne No. 20 in C♯ Minor, Op. Posth.">
+    {% include music.html id="_to0-qMolCg" %}
+  </div>
   <div aria-label="Yuhki Kuramoto - Lake Louise">
     {% include music.html id="8CuNbOL9Xe8" %}
   </div>
@@ -56,9 +59,6 @@ We sincerely appreciate the [band academy](https://map.naver.com/p/entry/place/1
   </div>
   <div aria-label="Nerd Connection – Back in Time (Covered by Check Shirts)">
     {% include music.html id="kLXU73_YnQY" %}
-  </div>
-  <div aria-label="Chopin – Nocturne No. 20 in C♯ Minor, Op. Posth.">
-    {% include music.html id="_to0-qMolCg" %}
   </div>
   <div aria-label="Chopin – Nocturne Op. 9 No. 2">
     {% include music.html id="AgPy94ZjZpo" %}
