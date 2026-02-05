@@ -42,14 +42,17 @@ We sincerely appreciate the [band academy](https://map.naver.com/p/entry/place/1
 </style>
 
 <div class="music-grid">
+  <div aria-label="Chopin – Nocturne No. 13 in C Minor Op. 48 No. 1">
+    {% include music.html id="0C4hiRfdoIk" %}
+  </div>
+  <div aria-label="Yuhki Kuramoto - Lake Louise">
+    {% include music.html id="9K7OUfH8rfA" %}
+  </div>
   <div aria-label="Chopin – Etude Op. 25 No. 1 in A♭ Major">
     {% include music.html id="R0YcFDC4TKY" %}
   </div>
   <div aria-label="Chopin – Nocturne No. 20 in C♯ Minor, Op. Posth.">
     {% include music.html id="_to0-qMolCg" %}
-  </div>
-  <div aria-label="Yuhki Kuramoto - Lake Louise">
-    {% include music.html id="8CuNbOL9Xe8" %}
   </div>
   <div aria-label="Nerd Connection – If I Have You Only (Covered by Check Shirts)">
     {% include music.html id="JSC378o0TMM" %}
