@@ -4,7 +4,7 @@ permalink: /mlp/
 title: MLP
 title2:
 description: 
-nav: true
+nav: false
 ---
 
 # Machine Learning at POSTECH (MLP) Workshop 

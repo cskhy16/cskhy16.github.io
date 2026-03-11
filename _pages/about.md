@@ -6,7 +6,7 @@ subtitle:
 
 profile:
   align: left
-  image: hykim_profile.jpg
+  image: hoyoung_kim.jpg
   image_circular: true
 
 news: true  # includes a list of news items
