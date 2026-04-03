@@ -20,8 +20,8 @@ teaching: true
 
 # **Hoyoung** Kim
 <br>
-I am a graduate student in the [Graduate School of Artificial Intelligence](https://ai.postech.ac.kr/) at [POSTECH](https://postech.ac.kr/eng/) and a member of the [Machine Learning Laboratory](https://ml.postech.ac.kr/#home), advised by Prof. [Jungseul Ok](https://sites.google.com/view/jungseulok). 
+I am a postdoctoral researcher in the [National AI Research Lab.](https://nairl.kr/) at [KAIST](https://www.kaist.ac.kr/kr/), working with Prof. [Jungseul Ok](https://sites.google.com/view/jungseulok). Previously, I received my Ph.D. in 2026 from the [Graduate School of Artificial Intelligence](https://ai.postech.ac.kr/) at [POSTECH](https://postech.ac.kr/eng/), where I was a member of the [Machine Learning Laboratory](https://ml.postech.ac.kr/#home) and was advised by Prof. [Jungseul Ok](https://sites.google.com/view/jungseulok). 
 
-My research interest lies in investigating diverse feedback mechanisms in machine learning, spanning from human-annotations to self-improvement, with the goal of the efficient evolution of artificial intelligence.
+My research interests lie in efficient feedback mechanisms, including human feedback such as preferences and AI-generated feedback for self-improvement, with the ultimate goal of advancing artificial intelligence more efficiently.
 
-If you are interested in my research projects, please feel free to contact me via [cskhy16@postech.ac.kr](mailto:cskhy16@postech.ac.kr?subject=Test).
+If you are interested in my research, please feel free to contact me via [cskhy16g@gmail.com](mailto:cskhy16g@gmail.com?subject=Test).
