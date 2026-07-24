@@ -16,12 +16,14 @@ bundle install
 bundle exec jekyll serve
 
 # Production build (outputs to _site/)
-bundle exec jekyll build
+bundle exec jekyll build              # bin/cibuild is an alias for this
 
-# Deploy to gh-pages branch
-./bin/deploy                          # default: master → gh-pages
+# Deploy to gh-pages branch (prompts y/N before proceeding)
+./bin/deploy --src main               # default src is master, but this repo uses main
 ./bin/deploy --no-push --verbose      # build without pushing
 ```
+
+There are no tests or linters; verify changes by building the site.
 
 ## Architecture
 
@@ -40,11 +42,11 @@ Content is organized into Jekyll collections defined in `_config.yml`, each with
 | `honors` | `_honors/` | Awards and honors |
 | `teaching` | `_teaching/` | Teaching activities |
 
-Each collection has a `limit` (default 5) controlling how many items display on the main page. Files prefixed with `_` (e.g., `_announcement_2.md`) are excluded from build output.
+Each collection has a `<name>_limit` setting in `_config.yml` (default 5) controlling how many items display on the main page. Files prefixed with `_` (e.g., `_announcement_2.md`, `_pages/_projects.md`) are excluded from build output — this is the convention for hiding content without deleting it.
 
 ### Publications
 
-Bibliography lives in `_bibliography/papers.bib` (BibTeX format), rendered by `jekyll-scholar` using APA style. Co-author linking is configured in `_data/coauthors.yml` which maps author last names to URLs.
+Bibliography lives in `_bibliography/papers.bib` (BibTeX format), rendered by `jekyll-scholar` using APA style. Entries with `selected={true}` appear in the homepage's selected-papers section. Co-author linking is configured in `_data/coauthors.yml` which maps author last names to URLs.
 
 ### Pages & Layouts
 
@@ -62,4 +64,4 @@ Bibliography lives in `_bibliography/papers.bib` (BibTeX format), rendered by `j
 
 ### CI/CD
 
-GitHub Actions (`.github/workflows/deploy.yml`) triggers on push to `master`/`main`, uses Ruby 3.2.2, installs mermaid.cli via npm, runs `bin/deploy` to build and push to `gh-pages`.
+GitHub Actions (`.github/workflows/deploy.yml`) triggers on push and pull requests to `master`/`main`, uses Ruby 3.2.2, installs mermaid.cli via npm, and runs `bin/deploy` to build and push to `gh-pages` (PR builds use `--no-push`). Pushing to `main` is all that's needed to deploy — CI handles the rest.
