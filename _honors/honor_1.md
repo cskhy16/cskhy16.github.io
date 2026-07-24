@@ -3,7 +3,7 @@ layout: post
 inline: true
 ---
 
-**Global AI Research Leap Challenge (2026)**
+**Global AI Research Leap Challenge Award (2026)**
 - *MMTB: Evaluating Terminal Agents on Multimedia-File Tasks*
 
 **CVPR Outstanding Reviewer (2025)**
