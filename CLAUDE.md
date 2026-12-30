@@ -57,7 +57,7 @@ Files prefixed with `_` (e.g. `_news/_announcement_2.md`, `_pages/_projects.md`)
 
 ### Sidebar and other pages
 
-`_includes/sidebar.html` lists the home sections from `_data/navigation.yml`, then every page with `nav: true` (label = `nav_title` or `title`), then the CV. `_pages/music.md` (Piano) keeps its videos in a `videos:` front-matter list (`id` = YouTube id, `title` = caption). Stand-alone pages use `_layouts/page.html` (heading = `title2` or `title`).
+`_includes/sidebar.html` lists the home sections from `_data/navigation.yml`, then every page with `nav: true` (label = `nav_title` or `title`). The CV is linked from the profile block only. `_pages/music.md` (Music) keeps its videos in a `videos:` front-matter list (`id` = YouTube id, `title` = caption). Stand-alone pages use `_layouts/page.html` (heading = `title2` or `title`).
 
 ### Key Config Notes
 

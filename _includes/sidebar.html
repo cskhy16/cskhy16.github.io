@@ -18,7 +18,6 @@
         {%- assign first_extra = false -%}
         {%- endif -%}
         {%- endfor %}
-        <a href="{{ site.cv_path | relative_url }}" class="{% if first_extra %}nav-sep{% endif %}">Curriculum Vitae</a>
       </nav>
       <div class="sidebar-bottom">&copy; {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.last_name }}</div>
     </aside>

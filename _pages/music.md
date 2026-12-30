@@ -2,7 +2,6 @@
 layout: page
 permalink: /music/
 title: Music
-nav_title: Piano
 title2: Music 🎹 🎧🎤
 description: 
 nav: true
