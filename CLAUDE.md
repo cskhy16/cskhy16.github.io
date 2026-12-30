@@ -66,4 +66,4 @@ Files prefixed with `_` (e.g. `_news/_announcement_2.md`, `_pages/_projects.md`)
 
 ### CI/CD
 
-GitHub Actions (`.github/workflows/deploy.yml`) triggers on push and pull requests to `master`/`main`, uses Ruby 3.2.2, installs mermaid.cli via npm, and runs `bin/deploy` to build and push to `gh-pages` (PR builds use `--no-push`). Pushing to `main` is all that's needed to deploy — CI handles the rest.
+GitHub Actions (`.github/workflows/deploy.yml`) triggers on push and pull requests to `master`/`main`, uses Ruby 3.2, installs mermaid.cli via npm, and runs `bin/deploy` to build and push to `gh-pages` (PR builds use `--no-push`). Pushing to `main` is all that's needed to deploy — CI handles the rest.
