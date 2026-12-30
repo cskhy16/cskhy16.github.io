@@ -3,15 +3,16 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: 
+first_name: Hoyoung
 middle_name: 
-last_name:
-email: cskhy16@postech.ac.kr
+last_name: Kim
+native_name: 김호영 # shown under the name in the sidebar
+email: cskhy16g@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Hoyoung Kim — research in data-centric artificial intelligence, learning from feedback, and AI agents.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website  # add your own keywords or leave empty
+keywords: Hoyoung Kim, data-centric AI, machine learning, active learning, AI agents  # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -38,6 +39,7 @@ footer_fixed: true
 
 # Dimensions
 max_width: 1000px
+cv_path: /assets/pdf/CV.pdf # linked from the sidebar and the profile
 
 # TODO: add layout settings (single page vs. multi-page)
 
@@ -53,11 +55,11 @@ og_image: # The site-wide (default for all links) Open Graph preview image
 # Social integration
 # -----------------------------------------------------------------------------
 
-github_username:
+github_username: cskhy16
 gitlab_username: # your GitLab user name
 twitter_username: # your Twitter handle
 linkedin_username: # your LinkedIn user name
-scholar_userid: # your Google Scholar ID
+scholar_userid: tuVPLyIAAAAJ # your Google Scholar ID
 orcid_id: # your ORCID ID
 medium_username: # your Medium username
 quora_username: # your Quora username
@@ -107,6 +109,11 @@ collections:
   projects:
     output: true
     permalink: /projects/:path/
+  service:
+    defaults:
+      layout: post
+    output: true
+    permalink: /service/:path/
   teaching:
     defaults:
       layout: post
@@ -130,7 +137,7 @@ collections:
 
 
 news_limit: 5
-honors_limit: 5
+honors_limit: 10
 teaching_limit: 5
 experience_limit: 5
 education_limit: 5
@@ -250,6 +257,9 @@ scholar:
   details_link: Details
 
   query: "@*"
+  group_by: year
+  group_order: descending
+  bibliography_group_tag: 'h3'
 
 
 # -----------------------------------------------------------------------------
@@ -290,16 +300,16 @@ enable_google_analytics:    false  # enables google analytics
 enable_panelbear_analytics: false  # enables panelbear analytics
 enable_google_verification: false  # enables google site verification
 enable_bing_verification:   false  # enables bing site verification
-enable_masonry:             true   # enables automatic project cards arangement
+enable_masonry:             false  # enables automatic project cards arangement
 enable_math:                true   # enables math typesetting (uses MathJax)
 enable_tooltips:            false  # enables automatic tooltip links generated
                                    # for each section titles on pages and posts
-enable_darkmode:            true   # enables switching between light/dark modes
+enable_darkmode:            false  # enables switching between light/dark modes
 enable_navbar_social:       false  # enables displaying social links in the
                                    # navbar on the about page
 enable_project_categories:  true   # enables categorization of projects into
                                    # multiple categories
-enable_medium_zoom:         true   # enables image zoom feature (as on medium.com)
+enable_medium_zoom:         false  # enables image zoom feature (as on medium.com)
 
 
 # -----------------------------------------------------------------------------

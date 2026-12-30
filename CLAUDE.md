@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Personal academic website for Hoyoung Kim, built on the **al-folio** Jekyll theme. Deployed to GitHub Pages at `https://cskhy16.github.io` via the `gh-pages` branch.
+Personal academic website for Hoyoung Kim. Jekyll site (originally al-folio, now a custom single-page design: fixed left sidebar + one reading column, no Bootstrap/jQuery, light theme only). Deployed to GitHub Pages at `https://cskhy16.github.io` via the `gh-pages` branch.
 
 ## Build & Development Commands
 
@@ -27,40 +27,42 @@ There are no tests or linters; verify changes by building the site.
 
 ## Architecture
 
-**Jekyll site** using kramdown (GFM) markdown, rouge syntax highlighting, and compressed SASS output.
+**Jekyll site** using kramdown (GFM) markdown and compressed SASS output. All styling is in `_sass/_site.scss` (imported by `assets/css/main.scss`); the only script is `assets/js/site.js` (sidebar scroll-spy).
 
-### Content Collections
+### Home page
 
-Content is organized into Jekyll collections defined in `_config.yml`, each with its own directory and output path:
+`_pages/about.md` (`permalink: /`, layout `_layouts/about.html`) is the whole home page. Its front matter holds the profile (`profile.image/role/affiliation`), `research_interests`, and on/off flags for each section; its body is the Biography text. Name, e-mail, Scholar/GitHub ids and `cv_path` come from `_config.yml`.
 
-| Collection | Directory | Purpose |
-|---|---|---|
-| `news` | `_news/` | Announcements on the about page |
-| `projects` | `_projects/` | Research/project portfolio |
-| `education` | `_education/` | Education history |
-| `experience` | `_experience/` | Work experience |
-| `honors` | `_honors/` | Awards and honors |
-| `teaching` | `_teaching/` | Teaching activities |
+Sections are filled from collections (newest = highest file number, lists are reversed):
 
-Each collection has a `<name>_limit` setting in `_config.yml` (default 5) controlling how many items display on the main page. Files prefixed with `_` (e.g., `_announcement_2.md`, `_pages/_projects.md`) are excluded from build output — this is the convention for hiding content without deleting it.
+| Collection | Directory | Rendered as | Front matter used |
+|---|---|---|---|
+| `news` | `_news/` | News list (`news_limit`, default 5) | `date`; body = text |
+| `experience` | `_experience/` | Timeline rows (above education) | `period`, `institution`; body = lines |
+| `education` | `_education/` | Timeline rows | `period`, `institution`; body = lines |
+| `teaching` | `_teaching/` | Plain lines under the timeline (TA, internships) | body |
+| `honors` | `_honors/` | Honors & Awards, one file per award | `year`, `award`, optional `paper`, `venue` |
+| `service` | `_service/` | Academic Service (reviewer lists) | body |
+| `projects` | `_projects/` | Not shown on the home page | |
+
+Files prefixed with `_` (e.g. `_news/_announcement_2.md`, `_pages/_projects.md`) are excluded from build output — this is the convention for hiding content without deleting it.
 
 ### Publications
 
-Bibliography lives in `_bibliography/papers.bib` (BibTeX format), rendered by `jekyll-scholar` using APA style. Entries with `selected={true}` appear in the homepage's selected-papers section. Co-author linking is configured in `_data/coauthors.yml` which maps author last names to URLs.
+`_bibliography/papers.bib`, rendered by `jekyll-scholar` through `_layouts/bib.html`, grouped by year (newest first; order inside a year = order in the file). Only entries with `selected={true}` are shown. Per entry:
 
-### Pages & Layouts
+- `year` must be a bare year (it is the group key). Put qualifiers in `note={Spotlight}` → shown as "ECCV 2026 (Spotlight)".
+- `abbr={ICML}` gives the short venue ("ICML 2026"). Without `abbr`, `booktitle` is printed as is (used for `Under review`).
+- `arxiv={id}` makes the title a link; optional `code`, `website`, `poster`, `slides`, `html` add small links.
 
-- `_pages/` — Top-level site pages (`about.md` is the homepage via `permalink: /`)
-- `_layouts/` — Page templates; `about.html` is the main landing layout, `post.html` for blog entries, `bib.html` for bibliography entries
-- `_includes/` — Reusable components (header, footer, news list, selected papers, etc.)
-- `_sass/` — Theme styling; `_themes.scss` defines `$theme-color` and dark mode variables
+### Sidebar and other pages
+
+`_includes/sidebar.html` lists the home sections from `_data/navigation.yml`, then every page with `nav: true` (label = `nav_title` or `title`), then the CV. `_pages/music.md` (Piano) keeps its videos in a `videos:` front-matter list (`id` = YouTube id, `title` = caption). Stand-alone pages use `_layouts/page.html` (heading = `title2` or `title`).
 
 ### Key Config Notes
 
-- Dark mode toggle is enabled (`enable_darkmode: true`)
 - MathJax is enabled for LaTeX rendering (`enable_math: true`)
-- Blog uses permalink pattern `/blog/:year/:title/`
-- Scholar config: `scholar.last_name: Kim`, `scholar.first_name: [Hoyoung]`
+- Scholar config: `scholar.last_name: Kim`, `scholar.first_name: [Hoyoung]` (used to bold the name in author lists)
 
 ### CI/CD
 

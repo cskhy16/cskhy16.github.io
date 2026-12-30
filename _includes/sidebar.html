@@ -1,0 +1,24 @@
+{%- assign home = '/' | relative_url -%}
+{%- assign is_home = false -%}
+{%- if page.url == '/' -%}{%- assign is_home = true -%}{%- endif -%}
+    <aside class="sidebar">
+      <a class="wordmark" href="{{ home }}">{{ site.first_name }} {{ site.last_name }}
+        {%- if site.native_name %}<span lang="ko">{{ site.native_name }}</span>{% endif -%}
+      </a>
+      <nav aria-label="Main navigation">
+        {%- for item in site.data.navigation %}
+        <a href="{{ home }}#{{ item.id }}" class="navlink{% if is_home and forloop.first %} active{% endif %}" data-section="{{ item.id }}"{% if is_home and forloop.first %} aria-current="location"{% endif %}>{{ item.title }}</a>
+        {%- endfor %}
+        {%- comment %} Stand-alone pages with `nav: true` (e.g. the music page). {% endcomment -%}
+        {%- assign sorted_pages = site.pages | sort: "nav_order" -%}
+        {%- assign first_extra = true -%}
+        {%- for p in sorted_pages -%}
+        {%- if p.nav and p.autogen == nil %}
+        <a href="{{ p.url | relative_url }}" class="navlink{% if first_extra %} nav-sep{% endif %}{% if page.url == p.url %} active{% endif %}"{% if page.url == p.url %} aria-current="page"{% endif %}>{{ p.nav_title | default: p.title }}</a>
+        {%- assign first_extra = false -%}
+        {%- endif -%}
+        {%- endfor %}
+        <a href="{{ site.cv_path | relative_url }}" class="{% if first_extra %}nav-sep{% endif %}">Curriculum Vitae</a>
+      </nav>
+      <div class="sidebar-bottom">&copy; {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.last_name }}</div>
+    </aside>

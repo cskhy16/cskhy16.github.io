@@ -1,8 +1,8 @@
 ---
 layout: post
-start_end: "Mar, 2016 - Aug, 2020"
+period: "2016 – 2020"
+institution: POSTECH
 inline: true
 ---
 
-[Pohang University of Science and Technology (POSTECH)](https://postech.ac.kr/eng/), Pohang, South Korea \
-B.S in [Computer Science and Engineering](https://cse.postech.ac.kr/eng/)
+B.S. in [Computer Science and Engineering](https://cse.postech.ac.kr/eng/)

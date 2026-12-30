@@ -1,89 +1,122 @@
 ---
 layout: default
 ---
-
-<!-- about.html -->
-      <div class="post">
-        <header class="post-header">
-          <h2 align="center" class="post-title">
-           {% if site.title == "blank" -%}<span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}{%- else -%}{{ site.title }}{%- endif %}
-          </h2>
-          <p class="desc">{{ page.subtitle }}</p>
+<!-- about.html: the single-page home -->
+{%- assign profile = page.profile -%}
+{%- assign cv = site.cv_path | relative_url -%}
+        <header id="home" class="intro">
+          <h1>{{ site.first_name }} {{ site.last_name }}</h1>
+          <div class="profile">
+            {%- if profile.image %}
+            <img class="portrait" src="{{ profile.image | prepend: '/assets/img/' | relative_url }}" alt="{{ site.first_name }} {{ site.last_name }}" width="125" height="158">
+            {%- endif %}
+            <div class="profile-info">
+              <p class="role">{{ profile.role }}</p>
+              <p class="affiliation">{{ profile.affiliation | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+              <p class="contact"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+              <div class="links">
+                {%- if site.scholar_userid %}<a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a><span aria-hidden="true">·</span>{% endif -%}
+                {%- if site.github_username %}<a href="https://github.com/{{ site.github_username }}">GitHub</a><span aria-hidden="true">·</span>{% endif -%}
+                <a href="{{ cv }}">CV</a>
+              </div>
+            </div>
+          </div>
         </header>
 
-        <article>
-          {% if page.profile -%}
-          <div class="profile float-{%- if page.profile.align == 'left' -%}left{%- else -%}right{%- endif -%}" style="max-width:220px; margin-top:40px; margin-right:50px">
-            {%- if page.profile.image %}
-              {%- assign profile_image_path = page.profile.image | prepend: 'assets/img/' -%}
-              
-              {% if page.profile.image_circular %}
-                {%- assign profile_image_class = "img-fluid z-depth-1 rounded-circle" -%}
-              {% else %}
-                {%- assign profile_image_class = "img-fluid z-depth-1 rounded" -%}
-              {% endif %}
+        <section class="section about" aria-labelledby="about-heading">
+          <h2 id="about-heading">Biography</h2>
+          {{ content }}
+        </section>
 
-              {% include figure.html
-              path=profile_image_path
-              class=profile_image_class
-              alt=page.profile.image -%}
-            {% endif -%}
-            {%- if page.profile.address %}
-            <div class="address">
-              {{ page.profile.address }}
-            </div>
+        {% if page.research_interests -%}
+        <section class="section" id="research" aria-labelledby="research-heading">
+          <h2 id="research-heading">Research Interests</h2>
+          <ul class="research-list">
+            {%- for item in page.research_interests %}
+            <li><strong>{{ item.topic }}</strong> — {{ item.detail }}</li>
+            {%- endfor %}
+          </ul>
+        </section>
+        {%- endif %}
+
+        {% if page.news -%}
+        <section class="section" id="news" aria-labelledby="news-heading">
+          <h2 id="news-heading">News</h2>
+          <ul class="news-list">
+            {%- assign news = site.news | reverse -%}
+            {%- for item in news limit: site.news_limit %}
+            <li><time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%b %-d, %Y" }}</time><span>
+              {%- if item.inline -%}
+                {{ item.content | remove: '<p>' | remove: '</p>' | strip }}
+              {%- else -%}
+                <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+              {%- endif -%}
+            </span></li>
+            {%- endfor %}
+          </ul>
+        </section>
+        {%- endif %}
+
+        {% if page.selected_papers -%}
+        <section class="section" id="publications" aria-labelledby="publications-heading">
+          <div class="section-heading">
+            <h2 id="publications-heading">Publications</h2>
+            {%- if site.scholar_userid %}
+            <a class="secondary-link" href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a>
             {%- endif %}
           </div>
-          {%- endif %}
+          <p class="publication-note">* denotes equal contribution.</p>
+          {% bibliography -f papers -q @*[selected=true]* %}
+        </section>
+        {%- endif %}
 
-          <div class="clearfix">
-            {{ content }}
-
+        {% if page.education or page.experience -%}
+        <section class="section" id="education" aria-labelledby="education-heading">
+          <h2 id="education-heading">Education &amp; Experience</h2>
+          <div class="timeline">
+            {%- if page.experience -%}
+            {%- assign experience = site.experience | reverse -%}
+            {%- for item in experience limit: site.experience_limit %}
+            {% include timeline_item.html item=item %}
+            {%- endfor -%}
+            {%- endif -%}
+            {%- if page.education -%}
+            {%- assign education = site.education | reverse -%}
+            {%- for item in education limit: site.education_limit %}
+            {% include timeline_item.html item=item %}
+            {%- endfor -%}
+            {%- endif %}
           </div>
-
-          {% if page.news -%}
-          <!-- News -->
-          {%- include news.html %}
+          {%- if page.teaching %}
+          <div class="plain-lines">
+            {%- for item in site.teaching limit: site.teaching_limit %}
+            {{ item.content }}
+            {%- endfor %}
+          </div>
           {%- endif %}
-          
-          {% if page.experience -%}
-          <!-- TA -->
-          {%- include experience.html %}
-          {%- endif %}
+        </section>
+        {%- endif %}
 
-          {% if page.education -%}
-          <!-- TA -->
-          {%- include education.html %}
-          {%- endif %}
-          
-          {% if page.selected_papers -%}
-          <!-- Selected papers -->
-          {%- include selected_papers.html %}
-          {%- endif %}
+        {% if page.honors -%}
+        <section class="section" id="awards" aria-labelledby="awards-heading">
+          <h2 id="awards-heading">Honors &amp; Awards</h2>
+          <ul class="award-list">
+            {%- assign honors = site.honors | reverse -%}
+            {%- for item in honors limit: site.honors_limit %}
+            <li><span class="date">{{ item.year }}</span><span>{{ item.award }}
+              {%- if item.paper %}<span class="award-detail"><em>{{ item.paper }}</em>{% if item.venue %} ({{ item.venue }}){% endif %}</span>{% endif -%}
+            </span></li>
+            {%- endfor %}
+          </ul>
+        </section>
+        {%- endif %}
 
-          {% if page.honors -%}
-          <!-- TA -->
-          {%- include honors.html %}
-          {%- endif %}
-
-          {% if page.teaching -%}
-          <!-- TA -->
-          {%- include teaching.html %}
-          {%- endif %}
-
-          {%- if page.social %}
-          <!-- Social -->
-          <!-- <div class="social">
-            <div class="contact-icons">
-            {% include social.html %}
-            </div>
-
-            <div class="contact-note">
-              {{ site.contact_note }}
-            </div>
-            
-          </div> -->
-          {%- endif %}
-        </article>
-
-</div>
+        {% if page.service -%}
+        <section class="section" id="service" aria-labelledby="service-heading">
+          <h2 id="service-heading">Academic Service</h2>
+          {%- for item in site.service %}
+          {{ item.content }}
+          {%- endfor %}
+          <p><a href="{{ cv }}">Curriculum vitae</a></p>
+        </section>
+        {%- endif %}
