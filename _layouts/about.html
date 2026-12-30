@@ -88,11 +88,16 @@ layout: default
             {%- endif %}
           </div>
           {%- if page.teaching %}
-          <div class="plain-lines">
-            {%- for item in site.teaching limit: site.teaching_limit %}
-            {{ item.content }}
+          {%- for item in site.teaching limit: site.teaching_limit -%}
+          {%- for group in item.groups %}
+          <h3 class="subheading">{{ group.title }}</h3>
+          <ul class="dated-list">
+            {%- for entry in group.items %}
+            <li><span class="date">{{ entry.date }}</span><span>{{ entry.text }}</span></li>
             {%- endfor %}
-          </div>
+          </ul>
+          {%- endfor -%}
+          {%- endfor %}
           {%- endif %}
         </section>
         {%- endif %}

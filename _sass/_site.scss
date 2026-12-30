@@ -87,8 +87,9 @@ span.paper-title { color: var(--ink); }
 .timeline > div { display: grid; grid-template-columns: 140px 1fr; gap: 12px; }
 .timeline strong { display: block; }
 .timeline-body p { margin: 0; color: var(--muted); font-size: 15px; }
-.plain-lines { margin-top: 22px; }
-.plain-lines p { margin: 0 0 7px; }
+.subheading { margin: 26px 0 6px; color: var(--ink); font: 600 16px/1.4 var(--sans); }
+.dated-list { list-style: none; padding: 0; margin: 0; }
+.dated-list li { display: grid; grid-template-columns: 140px 1fr; column-gap: 12px; align-items: baseline; padding: 4px 0; }
 
 // ---------- Sub-pages (music, workshop, posts) ----------
 .page-header { margin-bottom: 22px; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
@@ -156,6 +157,7 @@ span.paper-title { color: var(--ink); }
   .news-list time { font-size: 13px; }
   .timeline > div { grid-template-columns: 1fr; gap: 2px; }
   .award-list li { grid-template-columns: 54px 1fr; gap: 8px; }
+  .dated-list li { grid-template-columns: 118px 1fr; gap: 8px; }
   .research-list li { margin-bottom: 5px; }
   .music-grid { grid-template-columns: 1fr; }
 }

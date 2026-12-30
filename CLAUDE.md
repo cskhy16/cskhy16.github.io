@@ -40,7 +40,7 @@ Sections are filled from collections (newest = highest file number, lists are re
 | `news` | `_news/` | News list (`news_limit`, default 5) | `date`; body = text |
 | `experience` | `_experience/` | Timeline rows (above education) | `period`, `institution`; body = lines |
 | `education` | `_education/` | Timeline rows | `period`, `institution`; body = lines |
-| `teaching` | `_teaching/` | Plain lines under the timeline (TA, internships) | body |
+| `teaching` | `_teaching/` | Dated lists under the timeline (TA, internships) | `groups` → `title`, `items` (`date`, `text`) |
 | `honors` | `_honors/` | Honors & Awards, one file per award | `year`, `award`, optional `paper`, `venue` |
 | `service` | `_service/` | Academic Service (reviewer lists) | body |
 | `projects` | `_projects/` | Not shown on the home page | |
