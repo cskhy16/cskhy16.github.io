@@ -137,7 +137,7 @@ collections:
     permalink: /education/:path/
 
 
-news_limit: 5
+news_limit: 7
 honors_limit: 10
 teaching_limit: 5
 experience_limit: 5

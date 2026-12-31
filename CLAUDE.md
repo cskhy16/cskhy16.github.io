@@ -37,7 +37,7 @@ Sections are filled from collections (newest = highest file number, lists are re
 
 | Collection | Directory | Rendered as | Front matter used |
 |---|---|---|---|
-| `news` | `_news/` | News list (`news_limit`, default 5) | `date`; body = text |
+| `news` | `_news/` | News list (`news_limit`, currently 7) | `date`; body = text |
 | `experience` | `_experience/` | Timeline rows (above education) | `period`, `institution`; body = lines |
 | `education` | `_education/` | Timeline rows | `period`, `institution`; body = lines |
 | `teaching` | `_teaching/` | Dated lists under the timeline (TA, internships) | `groups` → `title`, `items` (`date`, `text`) |

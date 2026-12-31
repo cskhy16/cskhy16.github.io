@@ -1,10 +1,10 @@
 # Sidebar entries that point at sections of the home page (id = section anchor).
 - id: home
   title: Home
-- id: education
-  title: Education &amp; Experience
 - id: about
   title: Biography
+- id: education
+  title: Education &amp; Experience
 - id: news
   title: News
 - id: publications
