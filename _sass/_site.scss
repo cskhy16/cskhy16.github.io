@@ -21,12 +21,12 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
 strong, b { font-weight: 600; }
 
 // ---------- Sidebar ----------
-.sidebar { position: fixed; inset: 0 auto 0 0; display: flex; flex-direction: column; width: 236px; padding: 52px 29px 28px 34px; border-right: 1px solid var(--rule); background: var(--rail); overflow: auto; }
+.sidebar { position: fixed; inset: 0 auto 0 0; display: flex; flex-direction: column; width: 236px; padding: 52px 18px 28px 34px; border-right: 1px solid var(--rule); background: var(--rail); overflow: auto; }
 .wordmark { display: block; margin-bottom: 37px; font: 600 22px/1.22 var(--serif); color: var(--ink); letter-spacing: -.55px; white-space: nowrap; text-align: center; }
 .wordmark:hover { text-decoration: none; }
 .wordmark span { display: block; margin-top: 8px; color: var(--muted); font: 14px/1.4 var(--sans); letter-spacing: .04em; }
 .sidebar nav { display: flex; flex-direction: column; gap: 5px; }
-.sidebar nav a { position: relative; padding: 7px 0 7px 13px; color: #596160; font-size: 14px; font-weight: 450; line-height: 1.45; }
+.sidebar nav a { position: relative; padding: 7px 0 7px 13px; color: #596160; font-size: 14px; font-weight: 450; line-height: 1.45; white-space: nowrap; }
 .sidebar nav a.active { color: var(--ink); font-weight: 650; }
 .sidebar nav a.active::before { content: ""; position: absolute; inset: 6px auto 6px 0; width: 2px; background: var(--ink); }
 .sidebar nav .nav-sep { border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 13px; }
@@ -128,10 +128,10 @@ span.paper-title { color: var(--ink); }
   main { margin-left: 260px; }
 }
 @media (max-width: 900px) {
-  .sidebar { width: 195px; padding: 38px 18px 24px 23px; }
+  .sidebar { width: 204px; padding: 38px 10px 24px 20px; }
   .wordmark { font-size: 20px; }
   .sidebar nav a { font-size: 13px; }
-  main { margin-left: 195px; padding: 39px 36px 64px; }
+  main { margin-left: 204px; padding: 39px 36px 64px; }
 }
 @media (max-width: 680px) {
   html { scroll-padding-top: 114px; }
