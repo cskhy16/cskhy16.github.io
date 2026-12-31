@@ -73,7 +73,7 @@ layout: default
           <ul class="news-list">
             {%- assign news = site.news | reverse -%}
             {%- for item in news limit: site.news_limit %}
-            <li><time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%b %-d, %Y" }}</time><span>
+            <li><time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: "%b %Y" }}</time><span>
               {%- if item.inline -%}
                 {{ item.content | remove: '<p>' | remove: '</p>' | strip }}
               {%- else -%}

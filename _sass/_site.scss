@@ -61,6 +61,7 @@ h1 { font-size: 30px; margin: 0 0 20px; line-height: 1.2; }
 .news-list li, .award-list li { display: grid; grid-template-columns: 112px 1fr; column-gap: 16px; align-items: baseline; padding: 4px 0; }
 .news-list time, .date { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .award-list li { grid-template-columns: 68px 1fr; }
+.news-list li { grid-template-columns: 84px 1fr; }
 .award-list p { margin: 0; }
 .award-detail { display: block; color: var(--muted); font-size: 14px; line-height: 1.5; }
 
