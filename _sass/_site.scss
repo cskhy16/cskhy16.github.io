@@ -31,7 +31,7 @@ strong, b { font-weight: 600; }
 .sidebar nav a.active::before { content: ""; position: absolute; inset: 6px auto 6px 0; width: 2px; background: var(--ink); }
 .sidebar nav .nav-sep { border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 13px; }
 .sidebar nav .nav-sep.active::before { top: 15px; }
-.sidebar-bottom { margin-top: auto; padding-top: 40px; color: #737975; font-size: 12px; }
+.sidebar-bottom { margin-top: auto; padding-top: 40px; color: #737975; font-size: 12px; line-height: 1.7; }
 
 // ---------- Main column ----------
 main { margin-left: 236px; padding: 50px clamp(38px, 5.4vw, 87px) 75px; }

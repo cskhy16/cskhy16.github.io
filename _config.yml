@@ -14,6 +14,7 @@ footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
 keywords: Hoyoung Kim, data-centric AI, machine learning, active learning, AI agents  # add your own keywords or leave empty
 
+timezone: Asia/Seoul # so the "Last updated" date follows Korean time
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

@@ -19,5 +19,8 @@
         {%- endif -%}
         {%- endfor %}
       </nav>
-      <div class="sidebar-bottom">&copy; {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.last_name }}</div>
+      <div class="sidebar-bottom">
+        <div>Last updated: {{ site.time | date: '%b %-d, %Y' }}</div>
+        <div>&copy; {{ site.first_name }} {{ site.last_name }}</div>
+      </div>
     </aside>
