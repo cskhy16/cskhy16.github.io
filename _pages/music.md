@@ -33,7 +33,7 @@ videos:
 ---
 
 I have a strong passion for music, especially classical piano playing, as well as rapping and singing.
-Recently, I have been focused on playing Chopin's compositions and attending the [piano academy](https://map.naver.com/p/entry/place/1999753961?c=15.00,0,0,0,dh) for practice.
+Recently, I have been focused on playing Chopin's compositions and attending piano academies ([1](https://map.naver.com/p/entry/place/1999753961?c=15.00,0,0,0,dh), [2](https://map.naver.com/p/entry/place/1521170937)) for practice.
 Furthermore, I served as the keyboard session player for a band called Check Shirts.
 We sincerely appreciate the [band academy](https://map.naver.com/p/entry/place/15690794?c=19.24,0,0,0,dh) for providing us with a space to practice and perform.
 

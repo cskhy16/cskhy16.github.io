@@ -23,53 +23,6 @@ layout: default
           </div>
         </header>
 
-        <section class="section about" aria-labelledby="about-heading">
-          <h2 id="about-heading">Biography</h2>
-          {{ content }}
-        </section>
-
-        {% if page.research_interests -%}
-        <section class="section" id="research" aria-labelledby="research-heading">
-          <h2 id="research-heading">Research Interests</h2>
-          <ul class="research-list">
-            {%- for item in page.research_interests %}
-            <li><strong>{{ item.topic }}</strong> — {{ item.detail }}</li>
-            {%- endfor %}
-          </ul>
-        </section>
-        {%- endif %}
-
-        {% if page.news -%}
-        <section class="section" id="news" aria-labelledby="news-heading">
-          <h2 id="news-heading">News</h2>
-          <ul class="news-list">
-            {%- assign news = site.news | reverse -%}
-            {%- for item in news limit: site.news_limit %}
-            <li><time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%b %-d, %Y" }}</time><span>
-              {%- if item.inline -%}
-                {{ item.content | remove: '<p>' | remove: '</p>' | strip }}
-              {%- else -%}
-                <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
-              {%- endif -%}
-            </span></li>
-            {%- endfor %}
-          </ul>
-        </section>
-        {%- endif %}
-
-        {% if page.selected_papers -%}
-        <section class="section" id="publications" aria-labelledby="publications-heading">
-          <div class="section-heading">
-            <h2 id="publications-heading">Publications</h2>
-            {%- if site.scholar_userid %}
-            <a class="secondary-link" href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a>
-            {%- endif %}
-          </div>
-          <p class="publication-note">* denotes equal contribution.</p>
-          {% bibliography -f papers -q @*[selected=true]* %}
-        </section>
-        {%- endif %}
-
         {% if page.education or page.experience -%}
         <section class="section" id="education" aria-labelledby="education-heading">
           <h2 id="education-heading">Education &amp; Experience</h2>
@@ -99,6 +52,49 @@ layout: default
           {%- endfor -%}
           {%- endfor %}
           {%- endif %}
+        </section>
+        {%- endif %}
+
+        <section class="section about" id="about" aria-labelledby="about-heading">
+          <h2 id="about-heading">Biography</h2>
+          {{ content }}
+          {%- if page.research_interests %}
+          <ul class="research-list">
+            {%- for item in page.research_interests %}
+            <li><strong>{{ item.topic }}</strong> — {{ item.detail }}</li>
+            {%- endfor %}
+          </ul>
+          {%- endif %}
+        </section>
+
+        {% if page.news -%}
+        <section class="section" id="news" aria-labelledby="news-heading">
+          <h2 id="news-heading">News</h2>
+          <ul class="news-list">
+            {%- assign news = site.news | reverse -%}
+            {%- for item in news limit: site.news_limit %}
+            <li><time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%b %-d, %Y" }}</time><span>
+              {%- if item.inline -%}
+                {{ item.content | remove: '<p>' | remove: '</p>' | strip }}
+              {%- else -%}
+                <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+              {%- endif -%}
+            </span></li>
+            {%- endfor %}
+          </ul>
+        </section>
+        {%- endif %}
+
+        {% if page.selected_papers -%}
+        <section class="section" id="publications" aria-labelledby="publications-heading">
+          <div class="section-heading">
+            <h2 id="publications-heading">Publications</h2>
+            {%- if site.scholar_userid %}
+            <a class="secondary-link" href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a>
+            {%- endif %}
+          </div>
+          <p class="publication-note">* denotes equal contribution.</p>
+          {% bibliography -f papers -q @*[selected=true]* %}
         </section>
         {%- endif %}
 

@@ -1,15 +1,13 @@
 # Sidebar entries that point at sections of the home page (id = section anchor).
 - id: home
   title: Home
-- id: research
-  title: Research
+- id: education
+  title: Education &amp; Experience
+- id: about
+  title: Biography
 - id: news
   title: News
 - id: publications
   title: Publications
-- id: education
-  title: Education &amp; Experience
 - id: awards
   title: Honors &amp; Awards
-- id: service
-  title: Academic Service

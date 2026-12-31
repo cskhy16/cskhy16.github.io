@@ -20,9 +20,9 @@ news: true  # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 experience: true
 education: true
-teaching: true # teaching assistant / internship lines under the timeline
+teaching: false # teaching assistant / internship lists (content kept in _teaching/)
 honors: true
-service: true
+service: false # reviewer lists (content kept in _service/)
 ---
 
 I am a postdoctoral researcher at the [National AI Research Lab.](https://nairl.kr/) at [KAIST](https://www.kaist.ac.kr/), working with Prof. [Jungseul Ok](https://sites.google.com/view/jungseulok). I received my Ph.D. in 2026 from the [Graduate School of Artificial Intelligence](https://ai.postech.ac.kr/) at [POSTECH](https://postech.ac.kr/), where I was a member of the [Machine Learning Laboratory](https://ml.postech.ac.kr/).
